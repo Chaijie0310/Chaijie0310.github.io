@@ -35,3 +35,6 @@ pnpm-debug.log*
 
 # 临时公钥导出文件
 公钥-粘贴到GitHub.txt
+
+# 离线打包产物
+build/
